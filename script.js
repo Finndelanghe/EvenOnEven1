@@ -7,6 +7,6 @@ $("#knop").click(function() {
     }
       } else {
          $("#uitvoer").text("geef een geheel getal");
-      }
+      
 
 });
