@@ -5,5 +5,8 @@ $("#knop").click(function() {
     } else {
         $("#uitvoer").text("ONEVEN");
     }
+      } else {
+         $("#uitvoer").text("geef een geheel getal");
+      }
 
 });
